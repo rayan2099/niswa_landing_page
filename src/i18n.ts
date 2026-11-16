@@ -31,7 +31,7 @@ export const copy: Dict = {
   },
 
   'store.apple.small': { ar: 'متوفّر على', en: 'Download on the' },
-  'store.google.small': { ar: 'متوفّر على', en: 'Get it on' },
+  'store.google.soon': { ar: 'قريباً على', en: 'Coming soon to' },
 
   'features.eyebrow': { ar: 'كل ما تحتاجينه', en: 'Everything in one place' },
   'features.title': { ar: 'صحتكِ وفقهكِ في تطبيق واحد', en: 'Your health and fiqh, together' },
