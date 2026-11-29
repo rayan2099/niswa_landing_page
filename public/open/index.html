@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#FDFCFB" />
+<meta name="robots" content="noindex" />
+<meta name="apple-itunes-app" content="app-id=6826819471, app-argument=niswah://login-callback" />
+<title>Niswah | نسوة</title>
+<meta property="og:title" content="Niswah | نسوة" />
+<meta property="og:description" content="افتحي تطبيق نسوة · Open the Niswah app" />
+<meta property="og:image" content="https://niswah.app/logo.png" />
+<link rel="icon" type="image/png" href="/logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+<style>
+:root{--bg:#fdfcfb;--surface:#fff;--ink:#1c1917;--muted:#6b6461;--line:rgba(28,25,23,.08);--rose-deep:#8e244d}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg);color:var(--ink);font:16px/1.7 Cairo,Inter,system-ui,sans-serif;padding:16px}
+.card{width:100%;max-width:420px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px 24px;text-align:center}
+img{width:64px;height:auto}
+h1{font-size:22px;margin:12px 0 4px}
+p{color:var(--muted);margin:0 0 20px}
+a.btn{display:block;padding:14px;border-radius:14px;text-decoration:none;font-weight:700;margin-top:10px}
+a.primary{background:var(--rose-deep);color:#fff}
+a.secondary{border:1px solid var(--line);color:var(--rose-deep)}
+small{display:block;color:var(--muted);margin-top:16px}
+</style>
+</head>
+<body>
+<main class="card">
+<img src="/logo.png" alt="" />
+<h1>نسوة</h1>
+<p>نفتح لكِ التطبيق الآن… · Opening the app…</p>
+<a class="btn primary" href="niswah://login-callback">افتحي التطبيق · Open the app</a>
+<a class="btn secondary" href="https://apps.apple.com/app/id6826819471">التطبيق غير مثبت؟ حمّليه من App Store</a>
+<small>Don't have the app? Download it from the App Store.</small>
+</main>
+<script>
+// Try to open the installed app straight away. If it isn't installed,
+// nothing happens and the buttons above stay on screen.
+setTimeout(function () { window.location.href = "niswah://login-callback"; }, 150);
+</script>
+</body>
+</html>

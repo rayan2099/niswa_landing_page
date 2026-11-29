@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["CL3C9Y8FY7.com.niswah.niswah"],
+        "components": [
+          { "/": "/open", "comment": "Open the Niswah app" },
+          { "/": "/open/*" }
+        ]
+      }
+    ]
+  }
+}
